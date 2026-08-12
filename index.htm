@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning forms</title>
+</head>
+<body style="background-color: rgb(204, 245, 129); padding: 120px; font-family: Arial, sans-serif; float: center;">
+    <h1>HTML Form Creation</h1>
+    <form action="mailto:kizifresh22@gmail.com" method="post" enctype="text/plain">
+        <fieldset>
+            <legend>Personal information</legend>
+            <p><label for="Name" >Name:</label>
+            <input type="text" id="Name" placeholder="fullname" name="username" required></p>
+            <p><label for="password">Password:</label>
+            <input type="password" id="password" name="password" minlength="8" maxlength="8" placeholder="Eight characters only" required></p>
+            <p><label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="email address" required></p>
+            <p><label for="number">Age:</label>
+            <input type="number" placeholder="How old are you?" id="number" name="age" required></p>
+            <p><label for="tel">Telephone:</label>
+            <input type="tel" id="tel" name="telephone" placeholder="Your mobile number" required></p>
+            <p><label for="web">Website:</label>
+            <input type="url" id="web" name="website" placeholder="portfolio url"></p>
+        </fieldset>
+        <fieldset>
+            <legend>Date and time</legend>
+            <p><label for="date">Date of birth:</label>
+            <input type="date" id="date" name="date_of_birth" required></p>
+            <p><label for="dt time">Date and time:</label>
+            <input type="datetime-local" id="dt time" name="datetime_local"></p>
+            <p><label for="month">Month:</label>
+            <input type="month" id="month" name="month"></p>
+            <p><label for="week">Week:</label>
+            <input type="week" name="week" id="week"></p>
+            <p><label for="time">Time:</label>
+            <input type="time" id="time" name="time"></p>
+        </fieldset>
+        <fieldset>
+            <legend>Choice</legend>
+            Gender:
+            <p><label for="gender_m">Male:</label>
+                <input type="radio" id="gender_m" name="gender" required>
+                <label for="gender_f">Female:</label>
+                <input type="radio" name="gender" id="gender_f" required>
+            </p>
+            <br>Skills (select all that apply):
+            <p><label for="html">HTML</label>
+                <input type="checkbox" name="html" id="html">
+                <label for="css">CSS</label>
+                <input type="checkbox" name="css" id="css">
+                <label for="java">JAVASCRIPT</label>
+                <input type="checkbox" name="Javascript" id="java">         
+            </p>
+            <p><label for="color">Favorite Color</label>
+                <input type="color" id="color" name="color">           
+            </p>
+            <p>
+                <label for="skill_level">Skill Level (0-100):</label>
+                <input type="range" id="skill_level" name="skill_level" required>
+            </p>
+            <p>
+                <label for="country">Select country</label>
+                <select form="country" name="Country" required>
+                    <option>    choose</option>
+                    <option value="Nigeria">Nigeria</option>
+                    <option value="China">China</option>
+                    <option value="Spain">Spain</option>
+                    <option value="Argentina">Argentina</option>
+                </select>
+            </p>
+            
+        </fieldset>
+        <fieldset>
+            <legend>Uploads and Misc</legend>
+            <label for="upload">Upload file</label>
+            <input type="file" id="upload" name="file" required>
+            <p><label for="search">Search:</label>
+                <input type="search" id="search" name="search">
+            </p>
+            <p><label for="hidden">Hidden:</label>
+                <input type="hidden" id="hidden" name="hidden">
+            </p>
+            <p><label for="textarea">Message:</label>
+                <br><textarea id="textarea" name="message" rows="5" cols="50"></textarea>
+            </p>
+        </fieldset>
+        <p><input type="submit" value="Submit Form" style="background-color: rgba(38, 216, 112, 0.281); font-size: 20px; padding: 10px; font-family:Georgia, 'Times New Roman', Times, serif; border: 2px solid #000; border-radius: 10px;"></p>
+    </form>
+</body>
